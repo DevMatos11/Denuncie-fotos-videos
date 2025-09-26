@@ -1,0 +1,164 @@
+*  {
+     font-family: Arial, Helvetica, sans-serif; /* Todas as fontes padrão */
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f4f6fb; /* cor de fundo suave */
+    color: #333;
+    line-height: 1.6;
+    padding: 0 16px;  
+    margin: 0;
+}
+
+.header1 {
+    background-color: #4651f1;
+    padding: 15px 0;
+    border-radius: 0 0 15px 15px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+}
+
+.container1 {
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 32px;
+    margin: 0 auto;
+    max-width: 1000px;
+    padding: 20px;
+}
+
+
+.texto-app {
+    background: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.texto-app h3 {
+    margin-bottom: 12px;
+    color: #4651f1;
+}
+
+.texto-app p {
+    margin-bottom: 16px;
+}
+
+.texto-app ul {
+   padding-left: 20px;
+}
+
+.texto-app li {
+    margin-bottom: 8px;
+}
+
+.informativo {
+    display: block;
+    text-align: center;
+    margin: 30px 0;
+    font-size: 28px;
+    font-weight: bold;
+    color: #222;
+}
+
+.imagem {
+     max-width: 400px;
+    border-radius: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.container {
+   display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.container a {
+  background-color: #5e74f1;
+  border-radius: 8px;
+  padding: 10px 15px;
+  font-weight: bold;
+  color: #fff;
+  text-decoration: none;   /* remove o sublinhado padrão */
+  transition: background 0.3s;
+  cursor: pointer;
+}
+
+.container a:hover {
+  background-color: #3241d9;
+}
+
+.video {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 40px 0;
+    background: #f8f8f8;
+    border-radius: 16px;
+    box-shadow: 0 2px 12px rgba(44, 62, 80, 0.08);
+    padding: 24px;
+}
+
+.video video {
+    width: 320px;
+    max-width: 90vw;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(44, 62, 80, 0.12);
+    background: #fff;
+}
+
+
+#extraInfo {
+    max-height: 0;
+    overflow: hidden;
+    opacity: 0;
+    transition: all 0.5s ease;
+}
+
+#extraInfo.show {
+    max-height: 200px; /* altura suficiente para o texto */
+    opacity: 1;
+}
+
+/* Estilo do botão hambúrguer */
+.hamburger {
+    display: none;
+    font-size: 26px;
+    cursor: pointer;
+    color: white;
+    margin-right: 20px;
+}
+
+/* Responsividade */
+@media (max-width: 600px) {
+    .video video {
+        width: 100%;
+        min-width: 220px;
+    }
+}
+
+    .container.show {
+        display: flex; /* aparece quando clicado */
+    }
+
+    .video {
+        padding: 10px;
+        margin: 20px 0;
+    }
+
+    .video video {
+        width: 220px;
+        max-width: 98vw;
+    }
+
+    .informativo {
+        font-size: 22px;
+        margin: 20px 0;
+    }
+
+    .texto-app {
+        padding: 12px;
+    }
